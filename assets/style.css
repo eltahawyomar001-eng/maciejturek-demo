@@ -105,6 +105,8 @@ p:last-child { margin-bottom:0; }
 .nav__links { display:flex; align-items:center; gap:var(--sp-8); list-style:none; }
 .nav__links a { font-size:var(--text-sm); font-weight:500; color:var(--clr-text-secondary); transition:color var(--duration) var(--ease); }
 .nav__links a:hover { color:var(--clr-text); }
+.nav__links a.btn { color:var(--clr-white); }
+.nav__links a.btn:hover { color:var(--clr-white); }
 .nav__toggle { display:none; background:none; border:none; cursor:pointer; padding:var(--sp-2); }
 
 /* ---------- Buttons ---------- */
