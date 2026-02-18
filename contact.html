@@ -1,151 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact — Maciej Turek</title>
-  <meta name="description" content="Book a free strategy call or send a short brief. Let's fix your funnel.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css">
+  <meta name="description" content="Book a free strategy call or send a message. Let's talk about growing your business." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
 
-  <!-- ========== HEADER ========== -->
+  <!-- HEADER -->
   <header class="site-header">
-    <div class="container">
-      <nav class="nav">
-        <a href="index.html" class="nav__logo">Maciej Turek</a>
-        <ul class="nav__links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="results.html">Results</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="contact.html" class="btn btn--primary btn--sm">Book a Free Call</a></li>
-        </ul>
-        <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-        </button>
-      </nav>
-    </div>
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">maciejturek</a>
+      <ul class="nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="results.html">Results</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="btn btn--primary btn--sm">Book a Call</a></li>
+      </ul>
+      <button class="nav__toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </nav>
   </header>
 
-  <!-- ========== PAGE HEADER ========== -->
+  <!-- PAGE HEADER -->
   <section class="page-header">
     <div class="container">
-      <h1>Get in Touch</h1>
-      <p>Ready to discuss your growth challenges? Let's talk about how we can optimize your funnel, improve retention, or scale your acquisition.</p>
+      <h1>Get in touch</h1>
+      <p>Book a free strategy call or send me a message. No pitch, no pressure — just an honest conversation about growth.</p>
     </div>
   </section>
 
-  <!-- ========== CONTACT OPTIONS ========== -->
-  <section class="section">
+  <!-- DUAL CTA -->
+  <section class="section section--sm">
     <div class="container">
-      <div class="dual-cta" style="margin-bottom: var(--sp-16);">
-        <div class="card">
-          <div class="card__icon" style="margin:0 auto var(--sp-4);">📞</div>
-          <h3>Book a 30-min Free Strategy Call</h3>
-          <p class="text-sm">Use this short call to pressure-test your current funnel, ask questions, and see if it makes sense to work together.</p>
-          <a href="#" class="btn btn--primary" style="width:100%; margin-top:var(--sp-4);">Schedule a Call</a>
+      <div class="dual-cta">
+        <div class="card" style="text-align:center">
+          <div class="card__icon" style="margin:0 auto var(--sp-5)">
+            <svg class="icon"><use href="assets/icons.svg#icon-phone"/></svg>
+          </div>
+          <h3>Book a Call</h3>
+          <p class="text-sm">Schedule a free 30-minute strategy session. We'll look at your biggest growth opportunity together.</p>
+          <a href="https://wa.me/31636455101" class="btn btn--primary" target="_blank" rel="noopener" style="margin-top:var(--sp-4)">
+            WhatsApp +31 636 455 101
+            <svg class="icon"><use href="assets/icons.svg#icon-arrow-right"/></svg>
+          </a>
         </div>
-        <div class="card">
-          <div class="card__icon" style="margin:0 auto var(--sp-4);">✉️</div>
-          <h3>Prefer email? Send a short brief.</h3>
-          <p class="text-sm">Share a few details about your product, traffic, and where you think the funnel is leaking. I'll reply personally.</p>
-          <a href="mailto:maciej@turek.com" class="btn btn--outline" style="width:100%; margin-top:var(--sp-4);">Email maciej@turek.com</a>
+        <div class="card" style="text-align:center">
+          <div class="card__icon" style="margin:0 auto var(--sp-5)">
+            <svg class="icon"><use href="assets/icons.svg#icon-mail"/></svg>
+          </div>
+          <h3>Send an Email</h3>
+          <p class="text-sm">Prefer writing? Drop me a line and I'll get back to you within 24 hours.</p>
+          <a href="mailto:maciej@turek.com" class="btn btn--outline" style="margin-top:var(--sp-4)">
+            maciej@turek.com
+            <svg class="icon"><use href="assets/icons.svg#icon-arrow-right"/></svg>
+          </a>
         </div>
-      </div>
-
-      <!-- ========== CONTACT FORM ========== -->
-      <div class="container--narrow" style="margin: 0 auto;" id="contact">
-        <div class="section-header">
-          <h2>Tell me about your growth challenge</h2>
-        </div>
-        <form action="#" method="POST">
-          <div class="grid grid--2">
-            <div class="form-group">
-              <label class="form-label">First Name <span class="required">*</span></label>
-              <input type="text" class="form-input" placeholder="First name" required>
-            </div>
-            <div class="form-group">
-              <label class="form-label">Last Name</label>
-              <input type="text" class="form-input" placeholder="Last name">
-            </div>
-          </div>
-          <div class="form-group">
-            <label class="form-label">Work Email <span class="required">*</span></label>
-            <input type="email" class="form-input" placeholder="you@company.com" required>
-          </div>
-          <div class="form-group">
-            <label class="form-label">Company</label>
-            <input type="text" class="form-input" placeholder="Company name">
-          </div>
-          <div class="form-group">
-            <label class="form-label">What would you like to improve?</label>
-            <textarea class="form-textarea" placeholder="Tell me about your current growth challenge, what's working, what's not, and what you'd like to achieve..."></textarea>
-          </div>
-          <button type="submit" class="btn btn--primary btn--lg" style="width:100%;">Submit Your Brief</button>
-        </form>
       </div>
     </div>
   </section>
 
-  <!-- ========== DIRECT CONTACT ========== -->
-  <section class="section section--alt">
-    <div class="container container--narrow" style="text-align:center;">
-      <h2>Reach me directly</h2>
-      <p style="font-size:var(--text-lg);">
-        <a href="mailto:maciej@turek.com" style="font-weight:600;">maciej@turek.com</a>
-        <span style="margin:0 var(--sp-4); color:var(--clr-text-muted);">·</span>
-        <a href="https://wa.me/31636455101" style="font-weight:600;">WhatsApp +31 636 455 101</a>
-        <span style="margin:0 var(--sp-4); color:var(--clr-text-muted);">·</span>
-        <a href="https://www.linkedin.com/in/maciejturek/" target="_blank" rel="noopener" style="font-weight:600;">LinkedIn</a>
-      </p>
+  <!-- CONTACT FORM -->
+  <section class="section">
+    <div class="container container--narrow">
+      <div class="section-header">
+        <h2>Or send a message</h2>
+        <p>Tell me about your business and what you're looking to achieve.</p>
+      </div>
+
+      <form action="#" method="POST" class="card" style="padding:var(--sp-10)">
+        <div class="grid grid--2">
+          <div class="form-group">
+            <label class="form-label">Full Name <span class="required">*</span></label>
+            <input type="text" class="form-input" placeholder="Maciej Turek" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email <span class="required">*</span></label>
+            <input type="email" class="form-input" placeholder="maciej@turek.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Company</label>
+          <input type="text" class="form-input" placeholder="Your company name" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">What can I help with? <span class="required">*</span></label>
+          <select class="form-select" required>
+            <option value="" disabled selected>Select an option</option>
+            <option>Audit &amp; Strategy Sprint</option>
+            <option>Conversion Funnel Fix</option>
+            <option>Growth Partnership</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Message <span class="required">*</span></label>
+          <textarea class="form-textarea" placeholder="Tell me about your business, your current challenges, and what you'd like to achieve…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--lg" style="width:100%">
+          Send Message
+          <svg class="icon"><use href="assets/icons.svg#icon-arrow-right"/></svg>
+        </button>
+      </form>
     </div>
   </section>
 
-  <!-- ========== FOOTER ========== -->
+  <!-- DIRECT CONTACT -->
+  <section class="section section--sm section--alt">
+    <div class="container" style="text-align:center">
+      <p class="text-muted text-sm" style="margin-bottom:var(--sp-4)">Prefer a direct line?</p>
+      <div style="display:flex;align-items:center;justify-content:center;gap:var(--sp-8);flex-wrap:wrap">
+        <a href="mailto:maciej@turek.com" style="display:inline-flex;align-items:center;gap:var(--sp-2);font-weight:600;font-size:var(--text-sm)">
+          <svg class="icon icon--sm"><use href="assets/icons.svg#icon-mail"/></svg>
+          maciej@turek.com
+        </a>
+        <a href="https://wa.me/31636455101" style="display:inline-flex;align-items:center;gap:var(--sp-2);font-weight:600;font-size:var(--text-sm)" target="_blank" rel="noopener">
+          <svg class="icon icon--sm"><use href="assets/icons.svg#icon-phone"/></svg>
+          +31 636 455 101
+        </a>
+        <a href="https://linkedin.com/in/maciejturek/" style="display:inline-flex;align-items:center;gap:var(--sp-2);font-weight:600;font-size:var(--text-sm)" target="_blank" rel="noopener">
+          <svg class="icon icon--sm"><use href="assets/icons.svg#icon-globe"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer__brand">
-          <h3 style="color:#fff; margin-bottom: var(--sp-3);">Maciej Turek</h3>
-          <p>Growth Marketing Consultant — performance, retention, and data-driven strategy.</p>
-          <a href="mailto:maciej@turek.com">maciej@turek.com</a><br>
-          <a href="https://wa.me/31636455101">WhatsApp: +31 636 455 101</a>
+          <a href="index.html" class="nav__logo" style="color:#fff;display:inline-block;margin-bottom:var(--sp-4)">maciejturek</a>
+          <p>Revenue-focused growth consulting for scaling tech companies. Based in Amsterdam.</p>
+          <a href="mailto:maciej@turek.com">maciej@turek.com</a>
         </div>
         <div class="footer__col">
           <h4>Services</h4>
           <ul>
-            <li><a href="services.html">Audit &amp; Strategy Sprint</a></li>
-            <li><a href="services.html">Conversion Funnel Fix</a></li>
+            <li><a href="services.html">Audit &amp; Strategy</a></li>
+            <li><a href="services.html">Funnel Fix</a></li>
             <li><a href="services.html">Growth Partnership</a></li>
-            <li><a href="services.html">CRM Implementation</a></li>
-            <li><a href="services.html">Performance Marketing</a></li>
           </ul>
         </div>
         <div class="footer__col">
-          <h4>Resources</h4>
+          <h4>Company</h4>
           <ul>
-            <li><a href="#">AEO Growth Playbook</a></li>
-            <li><a href="#">CRM Checklist 2026</a></li>
-            <li><a href="#">Growth Architecture</a></li>
+            <li><a href="results.html">Results</a></li>
+            <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
         <div class="footer__col">
           <h4>Connect</h4>
           <ul>
-            <li><a href="results.html">Client Results</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="https://www.linkedin.com/in/maciejturek/" target="_blank" rel="noopener">LinkedIn</a></li>
-            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="https://linkedin.com/in/maciejturek/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://wa.me/31636455101" target="_blank" rel="noopener">WhatsApp</a></li>
           </ul>
         </div>
       </div>
       <div class="footer__bottom">
-        <span>&copy; 2026 Maciej Turek. All rights reserved.</span>
-        <span>Google Analytics Certified · Customer.io Certified Partner · Google Ads Search Certified</span>
+        <span>&copy; 2025 Maciej Turek. All rights reserved.</span>
+        <span>Amsterdam, Netherlands</span>
       </div>
     </div>
   </footer>

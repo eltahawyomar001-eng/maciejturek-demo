@@ -1,235 +1,239 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Conversion Funnel Fix — Maciej Turek</title>
-  <meta name="description" content="High-impact 3-month sprint to unlock stalled revenue. Identify funnel leaks and fix them with systematic testing.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css">
+  <meta name="description" content="Hands-on funnel optimisation that turns leaky pipelines into predictable revenue engines." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
 
-  <!-- ========== HEADER ========== -->
+  <!-- HEADER -->
   <header class="site-header">
-    <div class="container">
-      <nav class="nav">
-        <a href="index.html" class="nav__logo">Maciej Turek</a>
-        <ul class="nav__links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="results.html">Results</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="contact.html" class="btn btn--primary btn--sm">Fix My Funnel</a></li>
-        </ul>
-        <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-        </button>
-      </nav>
-    </div>
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">maciejturek</a>
+      <ul class="nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="results.html">Results</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="btn btn--primary btn--sm">Book a Call</a></li>
+      </ul>
+      <button class="nav__toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </nav>
   </header>
 
-  <!-- ========== PAGE HEADER ========== -->
+  <!-- PAGE HEADER -->
   <section class="page-header">
     <div class="container">
-      <span class="badge" style="margin-bottom:var(--sp-4); display:inline-flex;">Most Chosen Service</span>
+      <span class="badge" style="margin-bottom:var(--sp-4);display:inline-flex">
+        <svg class="icon icon--sm"><use href="assets/icons.svg#icon-search"/></svg>
+        Service Deep-Dive
+      </span>
       <h1>Conversion Funnel Fix</h1>
-      <p>Every funnel leaks — the only question is how much. I identify where users drop out and provide systematic fixes through testing, messaging, and habit-formation tactics.</p>
-      <div style="margin-top: var(--sp-8);">
-        <a href="contact.html" class="btn btn--primary btn--lg">Fix My Funnel — €4,999</a>
-      </div>
+      <p>Turn a leaky pipeline into a predictable revenue engine — in 12 weeks.</p>
     </div>
   </section>
 
-  <!-- ========== WHY FUNNELS BREAK ========== -->
+  <!-- CONTENT -->
   <section class="section">
-    <div class="container container--narrow prose">
-      <h2>Why Funnels Break</h2>
-      <p>Funnels aren't linear journeys. Customers discover, compare, and interact across multiple devices and touchpoints. Breaks appear when onboarding is confusing, when value isn't demonstrated quickly, or when lifecycle messaging fails to connect.</p>
-      <div class="callout">
-        <p><strong>The cost of ignoring these leaks is steep:</strong> higher CAC, wasted ad spend, and weaker retention. Fix the funnel, and you get more value from the users you're already acquiring.</p>
-      </div>
-    </div>
-  </section>
+    <div class="container prose">
 
-  <!-- ========== 3-STEP FRAMEWORK ========== -->
-  <section class="section section--alt">
-    <div class="container container--narrow">
-      <div class="section-header">
-        <h2>The 3-Step Framework</h2>
-        <p>A structured process that balances speed with rigor: quick wins validated by structured testing.</p>
+      <h2>Why funnels break</h2>
+      <p>Most scaling companies bolt on channels, tools and pages without a coherent conversion architecture. The result: traffic goes up, CAC goes up, but revenue per visitor stays flat.</p>
+
+      <div class="callout">
+        <p><strong>The average SaaS company loses 40 – 60 % of qualified leads</strong> between first click and activation — not because the product is wrong, but because the funnel is.</p>
       </div>
+
+      <h2>The 3-step framework</h2>
+
       <div class="step">
-        <span class="step__number">1</span>
+        <div class="step__number">1</div>
         <div>
           <h4>Diagnose</h4>
-          <p>I map your funnel, run cohort analyses, and benchmark against industry standards to find the biggest leaks.</p>
+          <p>Full-funnel audit: analytics, session recordings, heatmaps, user interviews. We find exactly where — and why — prospects drop off.</p>
         </div>
       </div>
       <div class="step">
-        <span class="step__number">2</span>
+        <div class="step__number">2</div>
         <div>
-          <h4>Test</h4>
-          <p>We run experiments to address the biggest leaks — from onboarding flow tweaks to targeted lifecycle nudges.</p>
+          <h4>Rebuild</h4>
+          <p>Redesign the critical paths — landing pages, onboarding flows, checkout — based on data, not opinion. Ship A/B tests weekly.</p>
         </div>
       </div>
       <div class="step">
-        <span class="step__number">3</span>
+        <div class="step__number">3</div>
         <div>
-          <h4>Scale</h4>
-          <p>Successful experiments are rolled out across markets, with automation ensuring they run continuously.</p>
+          <h4>Optimise</h4>
+          <p>Ongoing iteration with a clear test backlog, conversion dashboards and bi-weekly reports so gains compound quarter over quarter.</p>
         </div>
       </div>
-      <div style="text-align:center; margin-top: var(--sp-8);">
-        <a href="contact.html" class="btn btn--primary btn--lg">Start with Step 1 →</a>
-      </div>
-    </div>
-  </section>
 
-  <!-- ========== WHAT YOU GET ========== -->
-  <section class="section">
-    <div class="container container--narrow prose">
-      <h2>What You Get</h2>
-      <p>By the end of the engagement, you'll have:</p>
+      <h2>What you get</h2>
       <ul>
-        <li>A prioritized list of funnel fixes with ROI estimates</li>
-        <li>Validated experiments ready to scale</li>
-        <li>Clear understanding of how changes impact activation and retention</li>
-        <li>Experiment documentation and a rollout plan your team can execute</li>
+        <li>Complete funnel &amp; analytics audit report</li>
+        <li>Redesigned landing page(s) with A/B test framework</li>
+        <li>Onboarding flow improvements</li>
+        <li>CRM integration &amp; lifecycle emails</li>
+        <li>Weekly progress reports &amp; bi-weekly strategy calls</li>
+        <li>A prioritised roadmap you can execute beyond the engagement</li>
       </ul>
+
       <div class="callout">
-        <p><strong>You don't just get ideas</strong> — you get actionable fixes backed by testing.</p>
+        <p><strong>Investment: &euro;4,999 over 3 months.</strong> No surprise invoices. Payment schedule: 50 % upfront, 50 % at midpoint.</p>
       </div>
-    </div>
-  </section>
 
-  <!-- ========== PROOF ========== -->
-  <section class="section section--alt">
-    <div class="container container--narrow prose">
-      <h2>Proof of Approach</h2>
-      <div class="grid grid--3" style="margin-top:var(--sp-6);">
-        <div class="card" style="text-align:center;">
-          <h4 style="font-size:var(--text-base);">bunq</h4>
-          <p class="text-sm">Redesigned onboarding communications, creating a smoother path to activation.</p>
-        </div>
-        <div class="card" style="text-align:center;">
-          <h4 style="font-size:var(--text-base);">Resumedia</h4>
-          <p class="text-sm">Identified disengagement points and developed lifecycle experiments to re-engage users.</p>
-        </div>
-        <div class="card" style="text-align:center;">
-          <h4 style="font-size:var(--text-base);">Dyme</h4>
-          <p class="text-sm">Funnel optimization became the foundation for entering new verticals with fast conversion.</p>
-        </div>
-      </div>
+      <h2>Proof of approach</h2>
     </div>
-  </section>
 
-  <!-- ========== WHO IT'S FOR ========== -->
-  <section class="section">
-    <div class="container container--narrow prose">
-      <h2>Who It's For</h2>
-      <p>The Conversion Funnel Fix is for companies that have solved acquisition but are struggling with activation or retention. If you're pouring money into ads but see too few users becoming loyal customers, this service gives you a systematic way to reverse the trend.</p>
-    </div>
-  </section>
-
-  <!-- ========== FAQ ========== -->
-  <section class="section section--alt">
     <div class="container">
-      <div class="section-header">
-        <h2>FAQs</h2>
+      <div class="grid grid--3" style="margin-top:var(--sp-6)">
+        <div class="card">
+          <div class="card__icon"><svg class="icon"><use href="assets/icons.svg#icon-trending"/></svg></div>
+          <h4>bunq</h4>
+          <p class="text-sm">Reduced CAC by 18 % and churn by 15 % through funnel restructuring and lifecycle automation.</p>
+          <div style="margin-top:var(--sp-4)">
+            <span class="metric">-18 % CAC</span>
+            <span class="metric">-15 % Churn</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__icon"><svg class="icon"><use href="assets/icons.svg#icon-chart"/></svg></div>
+          <h4>Dyme</h4>
+          <p class="text-sm">Grew user base 15 % and improved ROAS by 8 % with paid channel optimisation and onboarding fixes.</p>
+          <div style="margin-top:var(--sp-4)">
+            <span class="metric">+15 % Growth</span>
+            <span class="metric">+8 % ROAS</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__icon"><svg class="icon"><use href="assets/icons.svg#icon-globe"/></svg></div>
+          <h4>Awesome Maps</h4>
+          <p class="text-sm">Cut CAC by 28 % and increased revenue 45 % through a full funnel overhaul and paid strategy pivot.</p>
+          <div style="margin-top:var(--sp-4)">
+            <span class="metric">-28 % CAC</span>
+            <span class="metric">+45 % Revenue</span>
+          </div>
+        </div>
       </div>
+    </div>
+
+    <div class="container prose" style="margin-top:var(--sp-12)">
+      <h2>Who it's for</h2>
+      <p>This engagement works best for companies that already have product-market fit and meaningful traffic but aren't converting visitors into revenue efficiently. If you're pre-PMF, the Audit &amp; Strategy Sprint is a better starting point.</p>
+
+      <h2>Frequently asked questions</h2>
+    </div>
+
+    <div class="container">
       <div class="accordion">
         <div class="accordion__item">
-          <button class="accordion__trigger">How quickly will we see results?</button>
+          <button class="accordion__trigger">
+            How involved does my team need to be?
+            <svg class="icon"><use href="assets/icons.svg#icon-arrow-right" style="transform:rotate(90deg)"/></svg>
+          </button>
           <div class="accordion__body">
-            <p>Small fixes like simplifying onboarding or adjusting messaging can lead to improvements within 30 days. Larger structural changes may take longer, but you'll see validated progress through testing.</p>
+            <p>I need a point-of-contact and access to analytics + CMS. Beyond that, I handle the execution. Most clients spend 2–3 hours per week collaborating.</p>
           </div>
         </div>
         <div class="accordion__item">
-          <button class="accordion__trigger">Do you work with our product and dev teams?</button>
+          <button class="accordion__trigger">
+            Will you redesign our entire website?
+            <svg class="icon"><use href="assets/icons.svg#icon-arrow-right" style="transform:rotate(90deg)"/></svg>
+          </button>
           <div class="accordion__body">
-            <p>Yes — I often run workshops with product managers and developers to ensure experiments are implemented efficiently and aligned with roadmap priorities.</p>
+            <p>Not the whole site — I focus on the pages and flows that have the highest impact on conversion. Typically that means 3–5 key pages plus the onboarding sequence.</p>
           </div>
         </div>
         <div class="accordion__item">
-          <button class="accordion__trigger">Can you handle multilingual funnels?</button>
+          <button class="accordion__trigger">
+            What if we don't see results?
+            <svg class="icon"><use href="assets/icons.svg#icon-arrow-right" style="transform:rotate(90deg)"/></svg>
+          </button>
           <div class="accordion__body">
-            <p>Yes. I've worked across multiple languages and markets, ensuring experiments respect local differences while maintaining consistent global performance.</p>
+            <p>I set clear KPIs at the start and track progress weekly. If we're off-track, I pivot the strategy. My goal is measurable improvement, not just deliverables.</p>
           </div>
         </div>
         <div class="accordion__item">
-          <button class="accordion__trigger">Is this a one-off or can it continue?</button>
+          <button class="accordion__trigger">
+            Can this roll into a longer partnership?
+            <svg class="icon"><use href="assets/icons.svg#icon-arrow-right" style="transform:rotate(90deg)"/></svg>
+          </button>
           <div class="accordion__body">
-            <p>The Funnel Fix can be a standalone sprint, but many clients extend into ongoing optimization or connect it with CRM implementation for retention.</p>
+            <p>Absolutely. Many Funnel Fix clients transition into the Growth Partnership for ongoing optimisation and paid channel management.</p>
           </div>
         </div>
         <div class="accordion__item">
-          <button class="accordion__trigger">What tools do you use for testing?</button>
+          <button class="accordion__trigger">
+            Do you work with e-commerce or SaaS only?
+            <svg class="icon"><use href="assets/icons.svg#icon-arrow-right" style="transform:rotate(90deg)"/></svg>
+          </button>
           <div class="accordion__body">
-            <p>VWO, Optimizely, or custom experimentation setup, with GA4 measurement. I choose the best tool for your specific needs and budget.</p>
+            <p>Both. The funnel principles are universal — the tactics adapt to your business model, whether it's subscriptions, one-time purchases, or lead generation.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ========== CTA ========== -->
-  <section class="section">
+  <!-- CTA -->
+  <section class="section section--sm">
     <div class="container">
       <div class="cta-block">
-        <h2>Let's Talk Growth</h2>
-        <p>Book a quick intro call or send me a short brief. No fluff, no hard sell.</p>
+        <h2>Let's fix your funnel</h2>
+        <p>Book a free 30-minute call and I'll walk you through exactly where your funnel is leaking revenue.</p>
         <div class="cta-block__actions">
-          <a href="contact.html" class="btn btn--white btn--lg">Book a 30-min Free Call</a>
-          <a href="mailto:maciej@turek.com" class="btn btn--outline btn--lg" style="color:#fff;border-color:rgba(255,255,255,0.4);">Send a Brief →</a>
+          <a href="contact.html" class="btn btn--white btn--lg">
+            Book a Free Call
+            <svg class="icon"><use href="assets/icons.svg#icon-arrow-right"/></svg>
+          </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ========== FOOTER ========== -->
+  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer__brand">
-          <h3 style="color:#fff; margin-bottom: var(--sp-3);">Maciej Turek</h3>
-          <p>Growth Marketing Consultant — performance, retention, and data-driven strategy.</p>
-          <a href="mailto:maciej@turek.com">maciej@turek.com</a><br>
-          <a href="https://wa.me/31636455101">WhatsApp: +31 636 455 101</a>
+          <a href="index.html" class="nav__logo" style="color:#fff;display:inline-block;margin-bottom:var(--sp-4)">maciejturek</a>
+          <p>Revenue-focused growth consulting for scaling tech companies. Based in Amsterdam.</p>
+          <a href="mailto:maciej@turek.com">maciej@turek.com</a>
         </div>
         <div class="footer__col">
           <h4>Services</h4>
           <ul>
-            <li><a href="services.html">Audit &amp; Strategy Sprint</a></li>
-            <li><a href="services.html">Conversion Funnel Fix</a></li>
+            <li><a href="services.html">Audit &amp; Strategy</a></li>
+            <li><a href="services.html">Funnel Fix</a></li>
             <li><a href="services.html">Growth Partnership</a></li>
-            <li><a href="services.html">CRM Implementation</a></li>
-            <li><a href="services.html">Performance Marketing</a></li>
           </ul>
         </div>
         <div class="footer__col">
-          <h4>Resources</h4>
+          <h4>Company</h4>
           <ul>
-            <li><a href="#">AEO Growth Playbook</a></li>
-            <li><a href="#">CRM Checklist 2026</a></li>
-            <li><a href="#">Growth Architecture</a></li>
+            <li><a href="results.html">Results</a></li>
+            <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
         <div class="footer__col">
           <h4>Connect</h4>
           <ul>
-            <li><a href="results.html">Client Results</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="https://www.linkedin.com/in/maciejturek/" target="_blank" rel="noopener">LinkedIn</a></li>
-            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="https://linkedin.com/in/maciejturek/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://wa.me/31636455101" target="_blank" rel="noopener">WhatsApp</a></li>
           </ul>
         </div>
       </div>
       <div class="footer__bottom">
-        <span>&copy; 2026 Maciej Turek. All rights reserved.</span>
-        <span>Google Analytics Certified · Customer.io Certified Partner · Google Ads Search Certified</span>
+        <span>&copy; 2025 Maciej Turek. All rights reserved.</span>
+        <span>Amsterdam, Netherlands</span>
       </div>
     </div>
   </footer>

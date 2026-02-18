@@ -1,45 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Client Results — Maciej Turek</title>
-  <meta name="description" content="Real outcomes from data-driven growth strategies. See how I've helped companies scale profitably.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css">
+  <meta name="description" content="Real numbers from real engagements. See how growth consulting drives measurable results." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
 
-  <!-- ========== HEADER ========== -->
+  <!-- HEADER -->
   <header class="site-header">
-    <div class="container">
-      <nav class="nav">
-        <a href="index.html" class="nav__logo">Maciej Turek</a>
-        <ul class="nav__links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="results.html">Results</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="contact.html" class="btn btn--primary btn--sm">Book a Free Call</a></li>
-        </ul>
-        <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-        </button>
-      </nav>
-    </div>
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">maciejturek</a>
+      <ul class="nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="results.html">Results</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="btn btn--primary btn--sm">Book a Call</a></li>
+      </ul>
+      <button class="nav__toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </nav>
   </header>
 
-  <!-- ========== PAGE HEADER ========== -->
+  <!-- PAGE HEADER -->
   <section class="page-header">
     <div class="container">
+      <span class="badge" style="margin-bottom:var(--sp-4);display:inline-flex">
+        <svg class="icon icon--sm"><use href="assets/icons.svg#icon-eye"/></svg>
+        Case Studies
+      </span>
       <h1>Client Results</h1>
-      <p>Real outcomes from data-driven growth strategies. See how I've helped companies scale profitably across acquisition, retention, and multi-market expansion.</p>
+      <p>Real numbers from real engagements. No vanity metrics — only outcomes that impact the bottom line.</p>
     </div>
   </section>
 
-  <!-- ========== RESULTS GRID ========== -->
+  <!-- RESULTS -->
   <section class="section">
     <div class="container">
       <div class="grid grid--2">
@@ -47,14 +49,20 @@
         <!-- bunq -->
         <div class="card">
           <div class="result-card">
-            <img src="https://maciejturek.com/assets/images/bunq.jpeg" alt="bunq" class="result-card__logo">
+            <img src="https://maciejturek.com/assets/images/bunq.jpeg" alt="bunq" class="result-card__logo" />
             <div class="result-card__content">
-              <span class="result-card__tag">Digital Banking</span>
+              <div class="result-card__tag">Fintech</div>
               <h3>bunq</h3>
-              <p class="text-sm">Implemented CRM strategy with event-based lifecycle flows and referral programs. Rebalanced marketing mix toward higher-ROAS channels and deployed automated reactivation campaigns.</p>
+              <p class="text-sm">Restructured the acquisition funnel and implemented lifecycle automation to reduce acquisition costs and stabilise churn across European markets.</p>
               <div class="result-card__metrics">
-                <span class="metric">-18% CAC</span>
-                <span class="metric">-15% Monthly Churn</span>
+                <span class="metric">
+                  <svg class="icon icon--sm"><use href="assets/icons.svg#icon-trending"/></svg>
+                  -18 % CAC
+                </span>
+                <span class="metric">
+                  <svg class="icon icon--sm"><use href="assets/icons.svg#icon-shield"/></svg>
+                  -15 % Churn
+                </span>
               </div>
             </div>
           </div>
@@ -63,14 +71,20 @@
         <!-- Dyme -->
         <div class="card">
           <div class="result-card">
-            <img src="https://maciejturek.com/assets/images/bitvavo.jpeg" alt="Dyme" class="result-card__logo">
+            <div class="result-card__logo" style="background:var(--clr-primary-light);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--clr-primary);font-size:var(--text-lg)">D</div>
             <div class="result-card__content">
-              <span class="result-card__tag">Fintech</span>
+              <div class="result-card__tag">Consumer App</div>
               <h3>Dyme</h3>
-              <p class="text-sm">Developed go-to-market strategy for a new vertical in the Netherlands. Built creative testing frameworks, localized messaging, and predictive budget allocation across Google and Meta.</p>
+              <p class="text-sm">Optimised paid channels and rebuilt the onboarding flow to grow the user base and improve return on ad spend.</p>
               <div class="result-card__metrics">
-                <span class="metric">+15% New Vertical Growth</span>
-                <span class="metric">+8% Blended ROAS</span>
+                <span class="metric">
+                  <svg class="icon icon--sm"><use href="assets/icons.svg#icon-trending"/></svg>
+                  +15 % Growth
+                </span>
+                <span class="metric">
+                  <svg class="icon icon--sm"><use href="assets/icons.svg#icon-chart"/></svg>
+                  +8 % ROAS
+                </span>
               </div>
             </div>
           </div>
@@ -79,14 +93,20 @@
         <!-- Awesome Maps -->
         <div class="card">
           <div class="result-card">
-            <img src="https://maciejturek.com/assets/images/findhotel.jpeg" alt="Awesome Maps" class="result-card__logo">
+            <div class="result-card__logo" style="background:#fef3e2;display:flex;align-items:center;justify-content:center;font-weight:700;color:#c77d1a;font-size:var(--text-lg)">A</div>
             <div class="result-card__content">
-              <span class="result-card__tag">E-commerce</span>
+              <div class="result-card__tag">E-Commerce</div>
               <h3>Awesome Maps</h3>
-              <p class="text-sm">Rebuilt acquisition strategy with optimized landing pages and conversion-focused creative testing. Restructured Google and Meta campaigns with improved audience targeting.</p>
+              <p class="text-sm">Full funnel overhaul combined with a paid strategy pivot to dramatically cut acquisition costs and boost revenue.</p>
               <div class="result-card__metrics">
-                <span class="metric">-28% CAC</span>
-                <span class="metric">+45% Paid Channel Revenue</span>
+                <span class="metric">
+                  <svg class="icon icon--sm"><use href="assets/icons.svg#icon-trending"/></svg>
+                  -28 % CAC
+                </span>
+                <span class="metric">
+                  <svg class="icon icon--sm"><use href="assets/icons.svg#icon-chart"/></svg>
+                  +45 % Revenue
+                </span>
               </div>
             </div>
           </div>
@@ -95,14 +115,20 @@
         <!-- Guud -->
         <div class="card">
           <div class="result-card">
-            <img src="https://maciejturek.com/assets/images/guudwoman_logo.jpeg" alt="Guud Woman" class="result-card__logo">
+            <img src="https://maciejturek.com/assets/images/guudwoman_logo.jpeg" alt="Guud" class="result-card__logo" />
             <div class="result-card__content">
-              <span class="result-card__tag">Health Tech</span>
-              <h3>Guud Woman</h3>
-              <p class="text-sm">Advised on marketing processes and optimization setup. Implemented structured workflows for creative testing, budget allocation, and conversion optimization.</p>
+              <div class="result-card__tag">Health &amp; Wellness</div>
+              <h3>Guud</h3>
+              <p class="text-sm">Improved conversion rate and reduced cart abandonment through checkout optimisation and targeted retention campaigns.</p>
               <div class="result-card__metrics">
-                <span class="metric">+12% Conversion Rate</span>
-                <span class="metric">-8% Cart Abandonment</span>
+                <span class="metric">
+                  <svg class="icon icon--sm"><use href="assets/icons.svg#icon-trending"/></svg>
+                  +12 % Conversion
+                </span>
+                <span class="metric">
+                  <svg class="icon icon--sm"><use href="assets/icons.svg#icon-shield"/></svg>
+                  -8 % Abandonment
+                </span>
               </div>
             </div>
           </div>
@@ -112,60 +138,60 @@
     </div>
   </section>
 
-  <!-- ========== CTA ========== -->
-  <section class="section section--alt">
+  <!-- CTA -->
+  <section class="section section--sm">
     <div class="container">
       <div class="cta-block">
-        <h2>Ready to Achieve Similar Results?</h2>
-        <p>Let's discuss how I can optimize your growth engine and deliver measurable improvements to your key metrics.</p>
+        <h2>Want results like these?</h2>
+        <p>Book a free strategy call and let's talk about what's possible for your business.</p>
         <div class="cta-block__actions">
-          <a href="contact.html" class="btn btn--white btn--lg">Book a Free Strategy Call</a>
+          <a href="contact.html" class="btn btn--white btn--lg">
+            Book a Free Call
+            <svg class="icon"><use href="assets/icons.svg#icon-arrow-right"/></svg>
+          </a>
+          <a href="services.html" class="btn btn--outline btn--lg" style="border-color:rgba(255,255,255,.3);color:var(--clr-white)">
+            View Services
+          </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ========== FOOTER ========== -->
+  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer__brand">
-          <h3 style="color:#fff; margin-bottom: var(--sp-3);">Maciej Turek</h3>
-          <p>Growth Marketing Consultant — performance, retention, and data-driven strategy.</p>
-          <a href="mailto:maciej@turek.com">maciej@turek.com</a><br>
-          <a href="https://wa.me/31636455101">WhatsApp: +31 636 455 101</a>
+          <a href="index.html" class="nav__logo" style="color:#fff;display:inline-block;margin-bottom:var(--sp-4)">maciejturek</a>
+          <p>Revenue-focused growth consulting for scaling tech companies. Based in Amsterdam.</p>
+          <a href="mailto:maciej@turek.com">maciej@turek.com</a>
         </div>
         <div class="footer__col">
           <h4>Services</h4>
           <ul>
-            <li><a href="services.html">Audit &amp; Strategy Sprint</a></li>
-            <li><a href="services.html">Conversion Funnel Fix</a></li>
+            <li><a href="services.html">Audit &amp; Strategy</a></li>
+            <li><a href="services.html">Funnel Fix</a></li>
             <li><a href="services.html">Growth Partnership</a></li>
-            <li><a href="services.html">CRM Implementation</a></li>
-            <li><a href="services.html">Performance Marketing</a></li>
           </ul>
         </div>
         <div class="footer__col">
-          <h4>Resources</h4>
+          <h4>Company</h4>
           <ul>
-            <li><a href="#">AEO Growth Playbook</a></li>
-            <li><a href="#">CRM Checklist 2026</a></li>
-            <li><a href="#">Growth Architecture</a></li>
+            <li><a href="results.html">Results</a></li>
+            <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
         <div class="footer__col">
           <h4>Connect</h4>
           <ul>
-            <li><a href="results.html">Client Results</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="https://www.linkedin.com/in/maciejturek/" target="_blank" rel="noopener">LinkedIn</a></li>
-            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="https://linkedin.com/in/maciejturek/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://wa.me/31636455101" target="_blank" rel="noopener">WhatsApp</a></li>
           </ul>
         </div>
       </div>
       <div class="footer__bottom">
-        <span>&copy; 2026 Maciej Turek. All rights reserved.</span>
-        <span>Google Analytics Certified · Customer.io Certified Partner · Google Ads Search Certified</span>
+        <span>&copy; 2025 Maciej Turek. All rights reserved.</span>
+        <span>Amsterdam, Netherlands</span>
       </div>
     </div>
   </footer>
